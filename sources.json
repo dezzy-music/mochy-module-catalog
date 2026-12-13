@@ -1,0 +1,15 @@
+[
+  {"repo":"ggottes/qtide","modules":["Pool","Tidal","Qobuz","Deezer"]},
+  {"repo":"Ichiro786/ultima","modules":["Ultima"],"manifest":"https://mochy-freeflac.vercel.app/manifest.json"},
+  {"repo":"1ofx9/navichy","modules":["Navichy"]},
+  {"repo":"1ofx9/mochy-navidrome-module","modules":["Navidrome (legacy)"]},
+  {"repo":"enakypbek099-bot/mochy-modules","modules":["Deezer preview","SoundCloud"]},
+  {"repo":"Rizky088/Mochy-Lyrics-Modules","modules":["Megalobiz","PetitLyrics"]},
+  {"repo":"Darsh-A/TasteFM-Mochy","modules":["TasteFM"]},
+  {"repo":"ngominhkhuan/Opux","modules":["Opux"]},
+  {"repo":"BlurOnGit/Yeno-s-Orbit-Module-for-Mochy","modules":["Yeno's Orbit (phone)","Yeno's Orbit (tablet)","Yeno's Orbit (lite)"]},
+  {"repo":"ka1rw/Bocidarok-theme","modules":["Bocidarok"]},
+  {"repo":"therielvokk-eng/RezChy-Evolution","modules":["RezChy Evolution"]},
+  {"repo":"valenelpequecorbalan/mochy-xeneize-os","modules":["Xeneize OS"]},
+  {"repo":"Rikki53/ChordWave-Modules","modules":["ChordWave","Kanso","VitroPlayer","AURORA MIRROR","Retro Deck","Glitch theme"]}
+]

@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "name": "mochy-module-catalog",
+  "owner": "dezzy-music",
+  "entries": [
+    {
+      "repo": "ka1rw/Bocidarok-theme",
+      "name": "Bocidarok-theme",
+      "modules": [
+        "Bocidarok"
+      ],
+      "url": "https://github.com/ka1rw/Bocidarok-theme",
+      "author": "ka1rw",
+      "authorUrl": "https://github.com/ka1rw",
+      "kind": "theme",
+      "license": null,
+      "downloads": 2228,
+      "stars": 2,
+      "description": "Bocchi The Rock theme for the Mochy music player app",
+      "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
+      "image": "https://raw.githubusercontent.com/ka1rw/Bocidarok-theme/main/banner-v2.webp",
+      "avatar": "https://avatars.githubusercontent.com/u/189197948?v=4",
+      "updatedAt": "2026-11-30T13:37:07Z",
+      "assets": [
+        {
+          "name": "bocchi-theme-mochyymodule.zip",
+          "url": "https://github.com/ka1rw/Bocidarok-theme/releases/download/1.3/bocchi-theme-mochyymodule.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "ggottes/qtide",
+      "name": "qtide",
+      "modules": [
+        "Pool",
+        "Tidal",
+        "Qobuz",
+        "Deezer"
+      ],
+      "url": "https://github.com/ggottes/qtide",
+      "author": "ggottes",
+      "authorUrl": "https://github.com/ggottes",
+      "kind": "source",
+      "license": null,
+      "downloads": 385,
+      "stars": 4,
+      "description": "Qtide — Qobuz, Tidal and Deezer modules for Mochy Music",
+      "readme": "Three Mochy modules that play songs from your own accounts. Each service is its own zip with its own switch and its own sign-in, so you take only the ones you need.",
+      "image": "https://opengraph.githubassets.com/catalog/ggottes/qtide",
+      "avatar": "https://avatars.githubusercontent.com/u/190363450?v=4",
+      "updatedAt": "2026-12-03T00:20:53Z",
+      "assets": [
+        {
+          "name": "qtide-deezer.mochyymodule.zip",
+          "url": "https://github.com/ggottes/qtide/releases/download/1.4/qtide-deezer.mochyymodule.zip",
+          "format": "zip"
+        },
+        {
+          "name": "qtide-qobuz.mochyymodule.zip",
+          "url": "https://github.com/ggottes/qtide/releases/download/1.4/qtide-qobuz.mochyymodule.zip",
+          "format": "zip"
+        },
+        {
+          "name": "qtide-tidal.mochyymodule.zip",
+          "url": "https://github.com/ggottes/qtide/releases/download/1.4/qtide-tidal.mochyymodule.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "1ofx9/navichy",
+      "name": "navichy",
+      "modules": [
+        "Navichy"
+      ],
+      "url": "https://github.com/1ofx9/navichy",
+      "author": "1ofx9",
+      "authorUrl": "https://github.com/1ofx9",
+      "kind": "source",
+      "license": "MIT",
+      "downloads": 38,
+      "stars": 0,
+      "description": "Navidrome/Subsonic module for Mochy Music.",
+      "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
+      "image": "https://opengraph.githubassets.com/catalog/1ofx9/navichy",
+      "avatar": "https://avatars.githubusercontent.com/u/76804630?v=4",
+      "updatedAt": "2026-12-07T16:32:55Z",
+      "assets": [
+        {
+          "name": "navichy.mochypck",
+          "url": "https://github.com/1ofx9/navichy/releases/download/v1.0.9/navichy.mochypck",
+          "format": "pack"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "therielvokk-eng/RezChy-Evolution",
+      "name": "RezChy-Evolution",
+      "modules": [
+        "RezChy Evolution"
+      ],
+      "url": "https://github.com/therielvokk-eng/RezChy-Evolution",
+      "author": "therielvokk-eng",
+      "authorUrl": "https://github.com/therielvokk-eng",
+      "kind": "theme",
+      "license": null,
+      "downloads": 16,
+      "stars": 1,
+      "description": "Module for Mochy Music App",
+      "readme": "",
+      "image": "https://opengraph.githubassets.com/catalog/therielvokk-eng/RezChy-Evolution",
+      "avatar": "https://avatars.githubusercontent.com/u/300209902?v=4",
+      "updatedAt": "2026-12-05T16:03:12Z",
+      "assets": [
+        {
+          "name": "rezchy_evo_1_23_4.zip",
+          "url": "https://github.com/therielvokk-eng/RezChy-Evolution/releases/download/RezChy/rezchy_evo_1_23_4.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "valenelpequecorbalan/mochy-xeneize-os",
+      "name": "mochy-xeneize-os",
+      "modules": [
+        "Xeneize OS"
+      ],
+      "url": "https://github.com/valenelpequecorbalan/mochy-xeneize-os",
+      "author": "valenelpequecorbalan",
+      "authorUrl": "https://github.com/valenelpequecorbalan",
+      "kind": "theme",
+      "license": "MIT",
+      "downloads": 16,
+      "stars": 0,
+      "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
+      "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
+      "image": "https://opengraph.githubassets.com/catalog/valenelpequecorbalan/mochy-xeneize-os",
+      "avatar": "https://avatars.githubusercontent.com/u/135174493?v=4",
+      "updatedAt": "2026-12-02T07:22:23Z",
+      "assets": [
+        {
+          "name": "xeneize-os.mochyymodule.zip",
+          "url": "https://github.com/valenelpequecorbalan/mochy-xeneize-os/releases/download/v1.0.4/xeneize-os.mochyymodule.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "Rikki53/ChordWave-Modules",
+      "name": "ChordWave-Modules",
+      "modules": [
+        "ChordWave",
+        "Kanso",
+        "VitroPlayer",
+        "AURORA MIRROR",
+        "Retro Deck",
+        "Glitch theme"
+      ],
+      "url": "https://github.com/Rikki53/ChordWave-Modules",
+      "author": "Rikki53",
+      "authorUrl": "https://github.com/Rikki53",
+      "kind": "theme",
+      "license": null,
+      "downloads": 15,
+      "stars": 0,
+      "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
+      "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
+      "image": "https://opengraph.githubassets.com/catalog/Rikki53/ChordWave-Modules",
+      "avatar": "https://avatars.githubusercontent.com/u/135516251?v=4",
+      "updatedAt": "2026-12-04T06:55:14Z",
+      "assets": [
+        {
+          "name": "glitch-theme-v2.31-chordwavemodule.zip",
+          "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/glitch-theme-v2.31/glitch-theme-v2.31-chordwavemodule.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "Ichiro786/ultima",
+      "name": "ultima",
+      "modules": [
+        "Ultima"
+      ],
+      "url": "https://github.com/Ichiro786/ultima",
+      "author": "Ichiro786",
+      "authorUrl": "https://github.com/Ichiro786",
+      "kind": "source",
+      "license": null,
+      "downloads": 14,
+      "stars": 0,
+      "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
+      "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
+      "image": "https://raw.githubusercontent.com/Ichiro786/ultima/main/vercel/public/logo.png",
+      "avatar": "https://avatars.githubusercontent.com/u/158778170?v=4",
+      "updatedAt": "2026-12-08T08:27:07Z",
+      "assets": [
+        {
+          "name": "ultima.zip",
+          "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "Darsh-A/TasteFM-Mochy",
+      "name": "TasteFM-Mochy",
+      "modules": [
+        "TasteFM"
+      ],
+      "url": "https://github.com/Darsh-A/TasteFM-Mochy",
+      "author": "Darsh-A",
+      "authorUrl": "https://github.com/Darsh-A",
+      "kind": "source",
+      "license": null,
+      "downloads": 13,
+      "stars": 0,
+      "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
+      "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
+      "image": "https://opengraph.githubassets.com/catalog/Darsh-A/TasteFM-Mochy",
+      "avatar": "https://avatars.githubusercontent.com/u/87588873?v=4",
+      "updatedAt": "2026-12-09T16:49:47Z",
+      "assets": [
+        {
+          "name": "tastefm.mochypck",
+          "url": "https://github.com/Darsh-A/TasteFM-Mochy/releases/download/v1.1.3/tastefm.mochypck",
+          "format": "pack"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "1ofx9/mochy-navidrome-module",
+      "name": "mochy-navidrome-module",
+      "modules": [
+        "Navidrome (legacy)"
+      ],
+      "url": "https://github.com/1ofx9/mochy-navidrome-module",
+      "author": "1ofx9",
+      "authorUrl": "https://github.com/1ofx9",
+      "kind": "other",
+      "license": "MIT",
+      "downloads": 0,
+      "stars": 0,
+      "description": "Self-hosted Navidrome provider module for Mochy Music.",
+      "readme": "A lightweight, stateless web module connecting Navidrome and Subsonic-compatible music servers to Mochy Music on Android.",
+      "image": "https://opengraph.githubassets.com/catalog/1ofx9/mochy-navidrome-module",
+      "avatar": "https://avatars.githubusercontent.com/u/76804630?v=4",
+      "updatedAt": "2026-12-07T15:14:39Z",
+      "assets": [],
+      "available": false
+    },
+    {
+      "repo": "BlurOnGit/Yeno-s-Orbit-Module-for-Mochy",
+      "name": "Yeno-s-Orbit-Module-for-Mochy",
+      "modules": [
+        "Yeno's Orbit (phone)",
+        "Yeno's Orbit (tablet)",
+        "Yeno's Orbit (lite)"
+      ],
+      "url": "https://github.com/BlurOnGit/Yeno-s-Orbit-Module-for-Mochy",
+      "author": "BlurOnGit",
+      "authorUrl": "https://github.com/BlurOnGit",
+      "kind": "theme",
+      "license": null,
+      "downloads": 0,
+      "stars": 1,
+      "description": "Yeno orbit module 🥀",
+      "readme": "A theme module for Mochy that makes the music player feel like space: a living sky behind the player, a dial around the cover art, and glass controls.",
+      "image": "https://opengraph.githubassets.com/catalog/BlurOnGit/Yeno-s-Orbit-Module-for-Mochy",
+      "avatar": "https://avatars.githubusercontent.com/u/359490536?v=4",
+      "updatedAt": "2026-12-01T08:30:28Z",
+      "assets": [
+        {
+          "name": "yenos-orbit_v1_11_8.zip",
+          "url": "https://github.com/user-attachments/files/35670129/yenos-orbit_v1_11_8.zip",
+          "format": "zip"
+        },
+        {
+          "name": "yenos-orbit-tablet-official_v1_11_8.zip",
+          "url": "https://github.com/user-attachments/files/35670138/yenos-orbit-tablet-official_v1_11_8.zip",
+          "format": "zip"
+        },
+        {
+          "name": "yenos-orbit_lite_v1_7_7.zip",
+          "url": "https://github.com/user-attachments/files/35670142/yenos-orbit_lite_v1_7_7.zip",
+          "format": "zip"
+        },
+        {
+          "name": "yenos-orbit_tablet-support-32_lite_v1_6_7.zip",
+          "url": "https://github.com/user-attachments/files/35670145/yenos-orbit_tablet-support-32_lite_v1_6_7.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "enakypbek099-bot/mochy-modules",
+      "name": "mochy-modules",
+      "modules": [
+        "Deezer preview",
+        "SoundCloud"
+      ],
+      "url": "https://github.com/enakypbek099-bot/mochy-modules",
+      "author": "enakypbek099-bot",
+      "authorUrl": "https://github.com/enakypbek099-bot",
+      "kind": "other",
+      "license": null,
+      "downloads": 0,
+      "stars": 0,
+      "description": "",
+      "readme": "",
+      "image": "https://opengraph.githubassets.com/catalog/enakypbek099-bot/mochy-modules",
+      "avatar": "https://avatars.githubusercontent.com/u/257713838?v=4",
+      "updatedAt": "2026-11-01T07:46:23Z",
+      "assets": [],
+      "available": false
+    },
+    {
+      "repo": "ngominhkhuan/Opux",
+      "name": "Opux",
+      "modules": [
+        "Opux"
+      ],
+      "url": "https://github.com/ngominhkhuan/Opux",
+      "author": "ngominhkhuan",
+      "authorUrl": "https://github.com/ngominhkhuan",
+      "kind": "theme",
+      "license": null,
+      "downloads": 0,
+      "stars": 0,
+      "description": "a cool player module for MOCHY music",
+      "readme": "",
+      "image": "https://opengraph.githubassets.com/catalog/ngominhkhuan/Opux",
+      "avatar": "https://avatars.githubusercontent.com/u/223647785?v=4",
+      "updatedAt": "2026-11-25T05:40:19Z",
+      "assets": [
+        {
+          "name": "manifest.json",
+          "url": "https://raw.githubusercontent.com/ngominhkhuan/Opux/main/manifest.json",
+          "format": "manifest"
+        }
+      ],
+      "available": true
+    },
+    {
+      "repo": "Rizky088/Mochy-Lyrics-Modules",
+      "name": "Megalobiz",
+      "modules": [
+        "Megalobiz"
+      ],
+      "url": "https://github.com/Rizky088/Mochy-Lyrics-Modules",
+      "author": "Rizky088",
+      "authorUrl": "https://github.com/Rizky088",
+      "kind": "lyrics",
+      "license": null,
+      "downloads": 0,
+      "stars": 0,
+      "description": "Synchronized LRC lyrics from Megalobiz Public API v1.",
+      "readme": "",
+      "image": "https://opengraph.githubassets.com/catalog/Rizky088/Mochy-Lyrics-Modules",
+      "avatar": "https://avatars.githubusercontent.com/u/84293250?v=4",
+      "updatedAt": "2026-11-24T22:25:03Z",
+      "assets": [],
+      "available": false,
+      "path": "packaging/megalobiz"
+    },
+    {
+      "repo": "Rizky088/Mochy-Lyrics-Modules",
+      "name": "PetitLyrics",
+      "modules": [
+        "PetitLyrics"
+      ],
+      "url": "https://github.com/Rizky088/Mochy-Lyrics-Modules",
+      "author": "Rizky088",
+      "authorUrl": "https://github.com/Rizky088",
+      "kind": "lyrics",
+      "license": null,
+      "downloads": 0,
+      "stars": 0,
+      "description": "Word-synced (WSY) and plain lyrics from PetitLyrics (strong JP & anime catalog).",
+      "readme": "",
+      "image": "https://opengraph.githubassets.com/catalog/Rizky088/Mochy-Lyrics-Modules",
+      "avatar": "https://avatars.githubusercontent.com/u/84293250?v=4",
+      "updatedAt": "2026-11-24T22:25:03Z",
+      "assets": [],
+      "available": false,
+      "path": "packaging/petitlyrics"
+    }
+  ]
+}

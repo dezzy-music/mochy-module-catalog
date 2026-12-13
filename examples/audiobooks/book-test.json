@@ -1,0 +1,14 @@
+{
+  "id": "book-test",
+  "title": "Example Audiobook",
+  "author": "Example Author",
+  "language": "es",
+  "cover": "https://audio.example.org/book.jpg",
+  "chapters": [
+    {
+      "title": "Capítulo 1",
+      "url": "https://audio.example.org/chapter.mp3",
+      "durationMs": 62000
+    }
+  ]
+}

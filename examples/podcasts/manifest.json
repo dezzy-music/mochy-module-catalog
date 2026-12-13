@@ -1,0 +1,10 @@
+{
+  "id": "example-podcasts",
+  "name": "Example podcasts",
+  "version": "1.0",
+  "category": "podcasts",
+  "resources": [
+    "podcasts"
+  ],
+  "url": "https://audio.example.org/podcasts-demo"
+}

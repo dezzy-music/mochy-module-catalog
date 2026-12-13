@@ -1,0 +1,10 @@
+{
+  "id": "example-radio",
+  "name": "Example radio",
+  "version": "1.0",
+  "category": "radio",
+  "resources": [
+    "radio"
+  ],
+  "url": "https://audio.example.org/radio-demo"
+}

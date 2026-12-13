@@ -1,0 +1,11 @@
+[
+  {
+    "id": "radio-test",
+    "name": "Example Radio",
+    "url": "https://audio.example.org/live.mp3",
+    "logo": "https://audio.example.org/logo.jpg",
+    "country": "MX",
+    "city": "México",
+    "genre": "rock"
+  }
+]

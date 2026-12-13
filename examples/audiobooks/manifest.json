@@ -1,0 +1,10 @@
+{
+  "id": "example-audiobooks",
+  "name": "Example audiobooks",
+  "version": "1.0",
+  "category": "audiobooks",
+  "resources": [
+    "audiobooks"
+  ],
+  "url": "https://audio.example.org/audiobooks-demo"
+}
