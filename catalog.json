@@ -14,7 +14,7 @@
       "authorUrl": "https://github.com/ka1rw",
       "kind": "theme",
       "license": null,
-      "downloads": 2275,
+      "downloads": 2322,
       "stars": 2,
       "description": "Bocchi The Rock theme for the Mochy music player app",
       "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
@@ -44,13 +44,13 @@
       "authorUrl": "https://github.com/ggottes",
       "kind": "source",
       "license": null,
-      "downloads": 399,
+      "downloads": 414,
       "stars": 4,
       "description": "Qtide — Qobuz, Tidal and Deezer modules for Mochy Music",
       "readme": "Three Mochy modules that play songs from your own accounts. Each service is its own zip with its own switch and its own sign-in, so you take only the ones you need.",
       "image": "https://opengraph.githubassets.com/catalog/ggottes/qtide",
       "avatar": "https://avatars.githubusercontent.com/u/190363450?v=4",
-      "updatedAt": "2026-12-03T00:20:53Z",
+      "updatedAt": "2026-12-15T16:36:36Z",
       "assets": [
         {
           "name": "qtide-deezer.mochyymodule.zip",
@@ -81,7 +81,7 @@
       "authorUrl": "https://github.com/1ofx9",
       "kind": "source",
       "license": "MIT",
-      "downloads": 40,
+      "downloads": 42,
       "stars": 0,
       "description": "Navidrome/Subsonic module for Mochy Music.",
       "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
@@ -108,7 +108,7 @@
       "authorUrl": "https://github.com/Darsh-A",
       "kind": "source",
       "license": null,
-      "downloads": 20,
+      "downloads": 22,
       "stars": 0,
       "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
       "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
@@ -125,6 +125,33 @@
       "available": true
     },
     {
+      "repo": "Ichiro786/ultima",
+      "name": "ultima",
+      "modules": [
+        "Ultima"
+      ],
+      "url": "https://github.com/Ichiro786/ultima",
+      "author": "Ichiro786",
+      "authorUrl": "https://github.com/Ichiro786",
+      "kind": "source",
+      "license": null,
+      "downloads": 19,
+      "stars": 0,
+      "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
+      "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
+      "image": "https://raw.githubusercontent.com/Ichiro786/ultima/main/vercel/public/logo.png",
+      "avatar": "https://avatars.githubusercontent.com/u/158778170?v=4",
+      "updatedAt": "2026-12-08T08:27:07Z",
+      "assets": [
+        {
+          "name": "ultima.zip",
+          "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
       "repo": "therielvokk-eng/RezChy-Evolution",
       "name": "RezChy-Evolution",
       "modules": [
@@ -135,7 +162,7 @@
       "authorUrl": "https://github.com/therielvokk-eng",
       "kind": "theme",
       "license": null,
-      "downloads": 18,
+      "downloads": 19,
       "stars": 1,
       "description": "Module for Mochy Music App",
       "readme": "",
@@ -162,7 +189,7 @@
       "authorUrl": "https://github.com/valenelpequecorbalan",
       "kind": "theme",
       "license": "MIT",
-      "downloads": 18,
+      "downloads": 19,
       "stars": 0,
       "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
       "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
@@ -194,7 +221,7 @@
       "authorUrl": "https://github.com/Rikki53",
       "kind": "theme",
       "license": null,
-      "downloads": 17,
+      "downloads": 18,
       "stars": 0,
       "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
       "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
@@ -205,33 +232,6 @@
         {
           "name": "glitch-theme-v2.31-chordwavemodule.zip",
           "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/glitch-theme-v2.31/glitch-theme-v2.31-chordwavemodule.zip",
-          "format": "zip"
-        }
-      ],
-      "available": true
-    },
-    {
-      "repo": "Ichiro786/ultima",
-      "name": "ultima",
-      "modules": [
-        "Ultima"
-      ],
-      "url": "https://github.com/Ichiro786/ultima",
-      "author": "Ichiro786",
-      "authorUrl": "https://github.com/Ichiro786",
-      "kind": "source",
-      "license": null,
-      "downloads": 16,
-      "stars": 0,
-      "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
-      "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
-      "image": "https://raw.githubusercontent.com/Ichiro786/ultima/main/vercel/public/logo.png",
-      "avatar": "https://avatars.githubusercontent.com/u/158778170?v=4",
-      "updatedAt": "2026-12-08T08:27:07Z",
-      "assets": [
-        {
-          "name": "ultima.zip",
-          "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
           "format": "zip"
         }
       ],
@@ -277,26 +277,16 @@
       "readme": "A theme module for Mochy that makes the music player feel like space: a living sky behind the player, a dial around the cover art, and glass controls.",
       "image": "https://opengraph.githubassets.com/catalog/BlurOnGit/Yeno-s-Orbit-Module-for-Mochy",
       "avatar": "https://avatars.githubusercontent.com/u/359490536?v=4",
-      "updatedAt": "2026-12-01T08:30:28Z",
+      "updatedAt": "2026-12-15T08:15:45Z",
       "assets": [
         {
-          "name": "yenos-orbit_v1_11_8.zip",
-          "url": "https://github.com/user-attachments/files/35670129/yenos-orbit_v1_11_8.zip",
+          "name": "yenos-orbit_v1_11_23.zip",
+          "url": "https://github.com/user-attachments/files/36368867/yenos-orbit_v1_11_23.zip",
           "format": "zip"
         },
         {
-          "name": "yenos-orbit-tablet-official_v1_11_8.zip",
-          "url": "https://github.com/user-attachments/files/35670138/yenos-orbit-tablet-official_v1_11_8.zip",
-          "format": "zip"
-        },
-        {
-          "name": "yenos-orbit_lite_v1_7_7.zip",
-          "url": "https://github.com/user-attachments/files/35670142/yenos-orbit_lite_v1_7_7.zip",
-          "format": "zip"
-        },
-        {
-          "name": "yenos-orbit_tablet-support-32_lite_v1_6_7.zip",
-          "url": "https://github.com/user-attachments/files/35670145/yenos-orbit_tablet-support-32_lite_v1_6_7.zip",
+          "name": "yenos-orbit-tablet-official_v1_11_23.zip",
+          "url": "https://github.com/user-attachments/files/36368933/yenos-orbit-tablet-official_v1_11_23.zip",
           "format": "zip"
         }
       ],
