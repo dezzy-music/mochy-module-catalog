@@ -14,7 +14,7 @@
       "authorUrl": "https://github.com/ka1rw",
       "kind": "theme",
       "license": null,
-      "downloads": 2371,
+      "downloads": 2400,
       "stars": 2,
       "description": "Bocchi The Rock theme for the Mochy music player app",
       "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
@@ -68,7 +68,7 @@
           "format": "zip"
         }
       ],
-      "available": true
+      "available": false
     },
     {
       "repo": "1ofx9/navichy",
@@ -81,7 +81,7 @@
       "authorUrl": "https://github.com/1ofx9",
       "kind": "source",
       "license": "MIT",
-      "downloads": 44,
+      "downloads": 45,
       "stars": 0,
       "description": "Navidrome/Subsonic module for Mochy Music.",
       "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
@@ -98,33 +98,6 @@
       "available": true
     },
     {
-      "repo": "Darsh-A/TasteFM-Mochy",
-      "name": "TasteFM-Mochy",
-      "modules": [
-        "TasteFM"
-      ],
-      "url": "https://github.com/Darsh-A/TasteFM-Mochy",
-      "author": "Darsh-A",
-      "authorUrl": "https://github.com/Darsh-A",
-      "kind": "source",
-      "license": null,
-      "downloads": 24,
-      "stars": 0,
-      "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
-      "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
-      "image": "https://opengraph.githubassets.com/catalog/Darsh-A/TasteFM-Mochy",
-      "avatar": "https://avatars.githubusercontent.com/u/87588873?v=4",
-      "updatedAt": "2026-12-14T05:26:28Z",
-      "assets": [
-        {
-          "name": "tastefm.mochypck",
-          "url": "https://github.com/Darsh-A/TasteFM-Mochy/releases/download/v2.0.1/tastefm.mochypck",
-          "format": "pack"
-        }
-      ],
-      "available": true
-    },
-    {
       "repo": "Ichiro786/ultima",
       "name": "ultima",
       "modules": [
@@ -135,7 +108,7 @@
       "authorUrl": "https://github.com/Ichiro786",
       "kind": "source",
       "license": null,
-      "downloads": 24,
+      "downloads": 26,
       "stars": 0,
       "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
       "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
@@ -152,6 +125,33 @@
       "available": true
     },
     {
+      "repo": "Darsh-A/TasteFM-Mochy",
+      "name": "TasteFM-Mochy",
+      "modules": [
+        "TasteFM"
+      ],
+      "url": "https://github.com/Darsh-A/TasteFM-Mochy",
+      "author": "Darsh-A",
+      "authorUrl": "https://github.com/Darsh-A",
+      "kind": "source",
+      "license": null,
+      "downloads": 25,
+      "stars": 0,
+      "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
+      "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
+      "image": "https://opengraph.githubassets.com/catalog/Darsh-A/TasteFM-Mochy",
+      "avatar": "https://avatars.githubusercontent.com/u/87588873?v=4",
+      "updatedAt": "2026-12-14T05:26:28Z",
+      "assets": [
+        {
+          "name": "tastefm.mochypck",
+          "url": "https://github.com/Darsh-A/TasteFM-Mochy/releases/download/v2.0.1/tastefm.mochypck",
+          "format": "pack"
+        }
+      ],
+      "available": true
+    },
+    {
       "repo": "therielvokk-eng/RezChy-Evolution",
       "name": "RezChy-Evolution",
       "modules": [
@@ -162,7 +162,7 @@
       "authorUrl": "https://github.com/therielvokk-eng",
       "kind": "theme",
       "license": null,
-      "downloads": 21,
+      "downloads": 22,
       "stars": 1,
       "description": "Module for Mochy Music App",
       "readme": "",
@@ -189,7 +189,7 @@
       "authorUrl": "https://github.com/valenelpequecorbalan",
       "kind": "theme",
       "license": "MIT",
-      "downloads": 21,
+      "downloads": 22,
       "stars": 0,
       "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
       "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
@@ -221,7 +221,7 @@
       "authorUrl": "https://github.com/Rikki53",
       "kind": "theme",
       "license": null,
-      "downloads": 20,
+      "downloads": 21,
       "stars": 0,
       "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
       "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
