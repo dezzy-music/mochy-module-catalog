@@ -4,6 +4,30 @@
   "owner": "dezzy-music",
   "entries": [
     {
+      "repo": "ggottes/qtide",
+      "name": "qtide",
+      "modules": [
+        "Pool",
+        "Tidal",
+        "Qobuz",
+        "Deezer"
+      ],
+      "url": "https://github.com/ggottes/qtide",
+      "author": "ggottes",
+      "authorUrl": "https://github.com/ggottes",
+      "kind": "other",
+      "license": "AGPL-3.0",
+      "downloads": 2733,
+      "stars": 26,
+      "description": "Qtide - local music bridge for Android: Deezer, Qobuz and Tidal to Mochy, BitChord and LastWave",
+      "readme": "Qtide is a standalone Android app that keeps your **Deeza**, **Kobuz**, **Tydal**, **Appel Music** and **Amazin Music** accounts on your phone and serves them to **Mochy**, **BitChord** and **LastWave** through a local server on `127.0.0.1:8765` — loopback only by default, with optional LAN sharing (`0.0.0.0`, Host-validated) from Settings. If port 8765 is already taken, the server automatically moves to the next free port.",
+      "image": "https://raw.githubusercontent.com/ggottes/qtide/main/docs/assets/qtide-logo-light.png?v=3",
+      "avatar": "https://avatars.githubusercontent.com/u/190363450?v=4",
+      "updatedAt": "2026-12-20T16:41:54Z",
+      "assets": [],
+      "available": false
+    },
+    {
       "repo": "ka1rw/Bocidarok-theme",
       "name": "Bocidarok-theme",
       "modules": [
@@ -14,7 +38,7 @@
       "authorUrl": "https://github.com/ka1rw",
       "kind": "theme",
       "license": null,
-      "downloads": 2505,
+      "downloads": 2528,
       "stars": 2,
       "description": "Bocchi The Rock theme for the Mochy music player app",
       "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
@@ -31,30 +55,6 @@
       "available": true
     },
     {
-      "repo": "ggottes/qtide",
-      "name": "qtide",
-      "modules": [
-        "Pool",
-        "Tidal",
-        "Qobuz",
-        "Deezer"
-      ],
-      "url": "https://github.com/ggottes/qtide",
-      "author": "ggottes",
-      "authorUrl": "https://github.com/ggottes",
-      "kind": "other",
-      "license": "AGPL-3.0",
-      "downloads": 2446,
-      "stars": 23,
-      "description": "Qtide - local music bridge for Android: Deezer, Qobuz and Tidal to Mochy, BitChord and LastWave",
-      "readme": "Qtide is a standalone Android app that keeps your **Deeza**, **Kobuz**, **Tydal**, **Appel Music** and **Amazin Music** accounts on your phone and serves them to **Mochy**, **BitChord** and **LastWave** through a local server on `127.0.0.1:8765` — loopback only by default, with optional LAN sharing (`0.0.0.0`, Host-validated) from Settings. If port 8765 is already taken, the server automatically moves to the next free port.",
-      "image": "https://raw.githubusercontent.com/ggottes/qtide/main/docs/assets/qtide-logo-light.png?v=3",
-      "avatar": "https://avatars.githubusercontent.com/u/190363450?v=4",
-      "updatedAt": "2026-12-20T16:41:54Z",
-      "assets": [],
-      "available": false
-    },
-    {
       "repo": "1ofx9/navichy",
       "name": "navichy",
       "modules": [
@@ -65,7 +65,7 @@
       "authorUrl": "https://github.com/1ofx9",
       "kind": "source",
       "license": "MIT",
-      "downloads": 49,
+      "downloads": 50,
       "stars": 0,
       "description": "Navidrome/Subsonic module for Mochy Music.",
       "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
@@ -92,7 +92,7 @@
       "authorUrl": "https://github.com/Darsh-A",
       "kind": "source",
       "license": null,
-      "downloads": 40,
+      "downloads": 43,
       "stars": 0,
       "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
       "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
@@ -109,33 +109,6 @@
       "available": true
     },
     {
-      "repo": "Ichiro786/ultima",
-      "name": "ultima",
-      "modules": [
-        "Ultima"
-      ],
-      "url": "https://github.com/Ichiro786/ultima",
-      "author": "Ichiro786",
-      "authorUrl": "https://github.com/Ichiro786",
-      "kind": "source",
-      "license": null,
-      "downloads": 35,
-      "stars": 0,
-      "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
-      "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
-      "image": "https://raw.githubusercontent.com/Ichiro786/ultima/main/vercel/public/logo.png",
-      "avatar": "https://avatars.githubusercontent.com/u/158778170?v=4",
-      "updatedAt": "2026-12-08T08:27:07Z",
-      "assets": [
-        {
-          "name": "ultima.zip",
-          "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
-          "format": "zip"
-        }
-      ],
-      "available": true
-    },
-    {
       "repo": "valenelpequecorbalan/mochy-xeneize-os",
       "name": "mochy-xeneize-os",
       "modules": [
@@ -146,7 +119,7 @@
       "authorUrl": "https://github.com/valenelpequecorbalan",
       "kind": "theme",
       "license": "MIT",
-      "downloads": 35,
+      "downloads": 39,
       "stars": 0,
       "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
       "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
@@ -163,6 +136,33 @@
       "available": true
     },
     {
+      "repo": "Ichiro786/ultima",
+      "name": "ultima",
+      "modules": [
+        "Ultima"
+      ],
+      "url": "https://github.com/Ichiro786/ultima",
+      "author": "Ichiro786",
+      "authorUrl": "https://github.com/Ichiro786",
+      "kind": "source",
+      "license": null,
+      "downloads": 37,
+      "stars": 0,
+      "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
+      "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
+      "image": "https://raw.githubusercontent.com/Ichiro786/ultima/main/vercel/public/logo.png",
+      "avatar": "https://avatars.githubusercontent.com/u/158778170?v=4",
+      "updatedAt": "2026-12-08T08:27:07Z",
+      "assets": [
+        {
+          "name": "ultima.zip",
+          "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
+          "format": "zip"
+        }
+      ],
+      "available": true
+    },
+    {
       "repo": "therielvokk-eng/RezChy-Evolution",
       "name": "RezChy-Evolution",
       "modules": [
@@ -173,7 +173,7 @@
       "authorUrl": "https://github.com/therielvokk-eng",
       "kind": "theme",
       "license": null,
-      "downloads": 33,
+      "downloads": 35,
       "stars": 1,
       "description": "Module for Mochy Music App",
       "readme": "",
@@ -205,7 +205,7 @@
       "authorUrl": "https://github.com/Rikki53",
       "kind": "theme",
       "license": null,
-      "downloads": 31,
+      "downloads": 34,
       "stars": 0,
       "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
       "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
