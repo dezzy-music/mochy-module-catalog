@@ -17,8 +17,8 @@
       "authorUrl": "https://github.com/ggottes",
       "kind": "other",
       "license": "AGPL-3.0",
-      "downloads": 2987,
-      "stars": 28,
+      "downloads": 3173,
+      "stars": 30,
       "description": "Qtide - local music bridge for Android: Deezer, Qobuz and Tidal to Mochy, BitChord and LastWave",
       "readme": "Qtide is a standalone Android app that keeps your **Deeza**, **Kobuz**, **Tydal**, **Appel Music** and **Amazin Music** accounts on your phone and serves them to **Mochy**, **BitChord** and **LastWave** through a local server on `127.0.0.1:8765` — loopback only by default, with optional LAN sharing (`0.0.0.0`, Host-validated) from Settings. If port 8765 is already taken, the server automatically moves to the next free port.",
       "image": "https://raw.githubusercontent.com/ggottes/qtide/main/docs/assets/qtide-logo-light.png?v=3",
@@ -38,7 +38,7 @@
       "authorUrl": "https://github.com/ka1rw",
       "kind": "theme",
       "license": null,
-      "downloads": 2555,
+      "downloads": 2562,
       "stars": 2,
       "description": "Bocchi The Rock theme for the Mochy music player app",
       "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
@@ -49,7 +49,10 @@
         {
           "name": "bocchi-theme-mochyymodule.zip",
           "url": "https://github.com/ka1rw/Bocidarok-theme/releases/download/1.3/bocchi-theme-mochyymodule.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "bocchi-theme",
+          "module": "Bocchi on Mochy",
+          "version": "1.3"
         }
       ],
       "available": true
@@ -65,7 +68,7 @@
       "authorUrl": "https://github.com/1ofx9",
       "kind": "source",
       "license": "MIT",
-      "downloads": 53,
+      "downloads": 54,
       "stars": 0,
       "description": "Navidrome/Subsonic module for Mochy Music.",
       "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
@@ -76,7 +79,10 @@
         {
           "name": "navichy.mochypck",
           "url": "https://github.com/1ofx9/navichy/releases/download/v1.0.9/navichy.mochypck",
-          "format": "pack"
+          "format": "pack",
+          "moduleId": "navichy",
+          "module": "Navichy",
+          "version": "1.0.9"
         }
       ],
       "available": true
@@ -92,7 +98,7 @@
       "authorUrl": "https://github.com/Darsh-A",
       "kind": "source",
       "license": null,
-      "downloads": 45,
+      "downloads": 50,
       "stars": 0,
       "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
       "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
@@ -103,7 +109,18 @@
         {
           "name": "tastefm.mochypck",
           "url": "https://github.com/Darsh-A/TasteFM-Mochy/releases/download/v2.0.1/tastefm.mochypck",
-          "format": "pack"
+          "format": "pack",
+          "moduleId": "com.tastefm.pack",
+          "module": "TasteFM",
+          "version": "2.0.1"
+        },
+        {
+          "name": "mochyfm.mochypck",
+          "url": "https://github.com/Darsh-A/TasteFM-Mochy/releases/download/v1.0.0/mochyfm.mochypck",
+          "format": "pack",
+          "moduleId": "com.mochyy.pack.lastfm",
+          "module": "MochyFM (Last.fm Home & Algorithm)",
+          "version": "1.0.0"
         }
       ],
       "available": true
@@ -119,7 +136,7 @@
       "authorUrl": "https://github.com/valenelpequecorbalan",
       "kind": "theme",
       "license": "MIT",
-      "downloads": 40,
+      "downloads": 41,
       "stars": 0,
       "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
       "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
@@ -130,7 +147,10 @@
         {
           "name": "xeneize-os.mochyymodule.zip",
           "url": "https://github.com/valenelpequecorbalan/mochy-xeneize-os/releases/download/v1.0.4/xeneize-os.mochyymodule.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "xeneize-os",
+          "module": "Xeneize OS",
+          "version": "1.0.4"
         }
       ],
       "available": true
@@ -146,7 +166,7 @@
       "authorUrl": "https://github.com/Ichiro786",
       "kind": "source",
       "license": null,
-      "downloads": 39,
+      "downloads": 40,
       "stars": 0,
       "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
       "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
@@ -157,7 +177,10 @@
         {
           "name": "ultima.zip",
           "url": "https://github.com/Ichiro786/ultima/releases/download/v2.2.5/ultima.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "ultima",
+          "module": "Ultima",
+          "version": "2.2.5"
         }
       ],
       "available": true
@@ -173,7 +196,7 @@
       "authorUrl": "https://github.com/therielvokk-eng",
       "kind": "theme",
       "license": null,
-      "downloads": 36,
+      "downloads": 37,
       "stars": 1,
       "description": "Module for Mochy Music App",
       "readme": "",
@@ -184,7 +207,10 @@
         {
           "name": "rezchy_evo_1_23_4.zip",
           "url": "https://github.com/therielvokk-eng/RezChy-Evolution/releases/download/RezChy/rezchy_evo_1_23_4.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "rezchy_evo",
+          "module": "REZCHY EVOLUTION",
+          "version": "1.23.4"
         }
       ],
       "available": true
@@ -205,7 +231,7 @@
       "authorUrl": "https://github.com/Rikki53",
       "kind": "theme",
       "license": null,
-      "downloads": 35,
+      "downloads": 36,
       "stars": 0,
       "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
       "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
@@ -216,7 +242,42 @@
         {
           "name": "glitch-theme-v2.31-chordwavemodule.zip",
           "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/glitch-theme-v2.31/glitch-theme-v2.31-chordwavemodule.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "wiki-theme",
+          "module": "Glitch Theme",
+          "version": "2.31"
+        },
+        {
+          "name": "retro-deck-v1.1-chordwavemodule.zip",
+          "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/retro-deck-v1.1/retro-deck-v1.1-chordwavemodule.zip",
+          "format": "zip",
+          "moduleId": "mochy-retro-cassette-deck",
+          "module": "Retro Cassette Deck",
+          "version": "1.2.4"
+        },
+        {
+          "name": "aurora-mirror-v4-chordwavemodule.zip",
+          "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/aurora-mirror-v4/aurora-mirror-v4-chordwavemodule.zip",
+          "format": "zip",
+          "moduleId": "afterglow-mirror",
+          "module": "AURORA MIRROR V-4",
+          "version": "4"
+        },
+        {
+          "name": "vitroplayer-1.0-chordwavemodule.zip",
+          "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/vitroplayer-1.0/vitroplayer-1.0-chordwavemodule.zip",
+          "format": "zip",
+          "moduleId": "vitro-player",
+          "module": "VitroPlayer",
+          "version": "1.0"
+        },
+        {
+          "name": "kanso-v1.0.0-chordwavemodule.zip",
+          "url": "https://github.com/Rikki53/ChordWave-Modules/releases/download/kanso-v1.0.0/kanso-v1.0.0-chordwavemodule.zip",
+          "format": "zip",
+          "moduleId": "kanso",
+          "module": "Kanso",
+          "version": "1.0.0"
         }
       ],
       "available": true
@@ -266,22 +327,34 @@
         {
           "name": "yenos-orbit-official_v1_11_25.zip",
           "url": "https://github.com/user-attachments/files/36487309/yenos-orbit-official_v1_11_25.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "yeno-orbit-lite",
+          "module": "Yeno’s Orbit",
+          "version": "1.11.25"
         },
         {
           "name": "yenos-orbit-tablet-official_v1_11_25.zip",
           "url": "https://github.com/user-attachments/files/36487316/yenos-orbit-tablet-official_v1_11_25.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "yeno-orbit-tablet-official",
+          "module": "Yeno’s Orbit Tablet Official Version",
+          "version": "1.11.25"
         },
         {
           "name": "yenos-orbit_lite_v1_7_11.zip",
           "url": "https://github.com/user-attachments/files/36487322/yenos-orbit_lite_v1_7_11.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "yeno-orbit-low-end",
+          "module": "Yeno’s Orbit Lite",
+          "version": "1.7.11"
         },
         {
           "name": "yenos-orbit_tablet-support-32_lite_v1_6_11.zip",
           "url": "https://github.com/user-attachments/files/36487325/yenos-orbit_tablet-support-32_lite_v1_6_11.zip",
-          "format": "zip"
+          "format": "zip",
+          "moduleId": "yeno-orbit-tablet-32-low-end",
+          "module": "Yeno’s Orbit Tablet Support 3:2 Lite",
+          "version": "1.6.11"
         }
       ],
       "available": true
@@ -330,7 +403,8 @@
         {
           "name": "manifest.json",
           "url": "https://raw.githubusercontent.com/ngominhkhuan/Opux/main/manifest.json",
-          "format": "manifest"
+          "format": "manifest",
+          "moduleId": "opux"
         }
       ],
       "available": true

@@ -32,8 +32,17 @@ def fetch(url, limit=MAX_JSON):
         headers["Accept"] = "application/vnd.github+json"
         if token := os.environ.get("GITHUB_TOKEN"):
             headers["Authorization"] = f"Bearer {token}"
-    with urlopen(Request(url, headers=headers), timeout=18) as response:
-        payload = response.read(limit + 1)
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers=headers), timeout=18) as response:
+                payload = response.read(limit + 1)
+            break
+        except HTTPError:
+            raise
+        except OSError:
+            # a module that only failed to download must not give way to its older copy
+            if attempt == 2:
+                raise
     if len(payload) > limit:
         raise ValueError(f"Response too large: {parsed.hostname}")
     return payload
@@ -104,10 +113,10 @@ def kind_of(manifest):
     return "other" if names else "source"
 
 
-def pack_kind(data):
-    """A .mochypck keeps a bit mask of what it brings right after its header (see modules/pack MochyPackCodec)."""
+def pack_details(data):
+    """What a .mochypck brings, its id, name and version, read right after its header (see modules/pack MochyPackCodec)."""
     if data[:4] != b"MPCK":
-        return "other"
+        return "other", None, None, None
     flags = struct.unpack(">H", data[6:8])[0]
     length = struct.unpack(">I", data[12:16])[0]
     index = data[80:80 + length]
@@ -120,11 +129,11 @@ def pack_kind(data):
         size = struct.unpack(">i", index[pos:pos + 4])[0]
         pos += 4
         if size == -1 and optional:
-            return
+            return None
         pos += size
+        return index[pos - size:pos].decode("utf-8", "replace")
 
-    for _ in range(3):
-        text()
+    pack_id, name, version = text(), text(), text()
     pos += 4
     text()
     text()
@@ -132,13 +141,8 @@ def pack_kind(data):
     text(True)
     pos += 8
     mask = struct.unpack(">q", index[pos:pos + 8])[0]
-    if mask & 0x1FF:
-        return "source"
-    if mask & (1 << 9):
-        return "lyrics"
-    if mask & (1 << 16):
-        return "theme"
-    return "other"
+    kind = "source" if mask & 0x1FF else "lyrics" if mask & (1 << 9) else "theme" if mask & (1 << 16) else "other"
+    return kind, pack_id, name, version
 
 
 def zip_manifest(url):
@@ -177,26 +181,58 @@ def tree_manifests(repo, branch):
     return sorted(paths, key=lambda path: (path.count("/"), path))[:24]
 
 
+# a repo can post each of its modules in a release of its own, so more than the newest one is read
+MAX_RELEASES = 12
+TRIAL = re.compile(r"(?:^|[-_. ])(?:test|debug)(?:$|[-_. ])", re.I)
+
+
+def asset_details(link):
+    """The asset as the catalog lists it, with the module's own id and version so the app can tell it's already in."""
+    name, url = link
+    if name.lower().endswith(".mochypck"):
+        kind, module_id, label, version = optional(lambda: pack_details(fetch(url, MAX_ZIP)), ("other", None, None, None))
+        asset = {"name": name, "url": url, "format": "pack"}
+    elif name.lower().endswith(".zip"):
+        manifest = optional(lambda: zip_manifest(url))
+        if not isinstance(manifest, dict):
+            return None
+        kind, module_id, label, version = kind_of(manifest), manifest.get("id"), manifest.get("name"), manifest.get("version")
+        asset = {"name": name, "url": url, "format": "zip"}
+    else:
+        return None
+    for key, value in (("moduleId", module_id), ("module", label), ("version", version)):
+        if value not in (None, ""):
+            asset[key] = str(value)
+    return asset, kind
+
+
 def release_assets(releases, kind):
-    """The newest release with something installable: attached .mochypck or zip with a manifest, or such links in its notes."""
-    for release in releases or []:
-        found = []
+    """Every module the releases hold, each in its newest copy: attached .mochypck or zip with a manifest, or such links in the notes."""
+    ordered = sorted((releases or [])[:MAX_RELEASES], key=lambda release: bool(TRIAL.search(release.get("tag_name") or "")))
+    linked = []
+    for release in ordered:
         links = [(asset["name"], asset["browser_download_url"]) for asset in release.get("assets", [])]
         links += [(urlsplit(url).path.rsplit("/", 1)[-1], url) for url in dict.fromkeys(BODY_LINK.findall(release.get("body") or ""))]
-        for name, url in links:
-            if name.lower().endswith(".mochypck"):
-                found.append({"name": name, "url": url, "format": "pack"})
-                if kind == "other":
-                    kind = optional(lambda: pack_kind(fetch(url, MAX_ZIP)), "other")
-            elif name.lower().endswith(".zip"):
-                metadata = optional(lambda: zip_manifest(url))
-                if metadata:
-                    found.append({"name": name, "url": url, "format": "zip"})
-                    if kind == "other":
-                        kind = kind_of(metadata)
-        if found:
-            return found, kind
-    return [], kind
+        linked.append(links)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        details = [list(pool.map(asset_details, links)) for links in linked]
+    found = []
+    seen = set()
+    for group in details:
+        marks = set()
+        for asset, asset_kind in filter(None, group):
+            own = {str(asset[key]).casefold() for key in ("moduleId", "module") if asset.get(key)}
+            # an older copy of a module that's already listed, or one that doesn't say which it is
+            if found and seen and (not own or own & seen):
+                continue
+            found.append(asset)
+            marks |= own
+            if kind == "other":
+                kind = asset_kind
+        seen |= marks
+        if found and not seen:
+            break
+    return found, kind
 
 
 def build_entries(source, previous):
@@ -245,7 +281,7 @@ def build_entries(source, previous):
             entry.update({"path": path.rsplit("/", 1)[0], "name": label or path, "modules": [label or path],
                           "description": (manifest or {}).get("description") or common["description"]})
         if usable:
-            entry["assets"] = [{"name": "manifest.json", "url": url, "format": "manifest"}]
+            entry["assets"] = [{"name": "manifest.json", "url": url, "format": "manifest", "moduleId": str(manifest["id"])}]
             entry["available"] = True
         entries.append(entry)
     if not entries:
@@ -273,7 +309,7 @@ def main():
     previous = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
     existing = {source["repo"].casefold() for source in sources}
     last = {(entry["repo"].casefold(), entry.get("path", "")): entry for entry in previous.get("entries", [])}
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         if args.discover:
             query = urlencode({"q": "topic:mochy-module archived:false", "per_page": 100})
             result = get_json(f"{API}search/repositories?{query}")
