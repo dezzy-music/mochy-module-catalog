@@ -17,8 +17,8 @@
       "authorUrl": "https://github.com/ggottes",
       "kind": "other",
       "license": "AGPL-3.0",
-      "downloads": 3386,
-      "stars": 34,
+      "downloads": 3548,
+      "stars": 36,
       "description": "Qtide - local music bridge for Android: Deezer, Qobuz and Tidal to Mochy, BitChord and LastWave",
       "readme": "Qtide is a standalone Android app that keeps your **Deeza**, **Kobuz**, **Tydal**, **Appel Music** and **Amazin Music** accounts on your phone and serves them to **Mochy**, **BitChord** and **LastWave** through a local server on `127.0.0.1:8765` — loopback only by default, with optional LAN sharing (`0.0.0.0`, Host-validated) from Settings. If port 8765 is already taken, the server automatically moves to the next free port.",
       "image": "https://raw.githubusercontent.com/ggottes/qtide/main/docs/assets/qtide-logo-light.png?v=3",
@@ -38,7 +38,7 @@
       "authorUrl": "https://github.com/ka1rw",
       "kind": "theme",
       "license": null,
-      "downloads": 2588,
+      "downloads": 2609,
       "stars": 2,
       "description": "Bocchi The Rock theme for the Mochy music player app",
       "readme": "A **Bocchi the Rock!** theme module for Mochy Music, an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.",
@@ -58,36 +58,6 @@
       "available": true
     },
     {
-      "repo": "1ofx9/navichy",
-      "name": "navichy",
-      "modules": [
-        "Navichy"
-      ],
-      "url": "https://github.com/1ofx9/navichy",
-      "author": "1ofx9",
-      "authorUrl": "https://github.com/1ofx9",
-      "kind": "source",
-      "license": "MIT",
-      "downloads": 70,
-      "stars": 0,
-      "description": "Navidrome/Subsonic module for Mochy Music.",
-      "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
-      "image": "https://opengraph.githubassets.com/catalog/1ofx9/navichy",
-      "avatar": "https://avatars.githubusercontent.com/u/76804630?v=4",
-      "updatedAt": "2026-12-07T16:32:55Z",
-      "assets": [
-        {
-          "name": "navichy.mochypck",
-          "url": "https://github.com/1ofx9/navichy/releases/download/v1.0.9/navichy.mochypck",
-          "format": "pack",
-          "moduleId": "navichy",
-          "module": "Navichy",
-          "version": "1.0.9"
-        }
-      ],
-      "available": true
-    },
-    {
       "repo": "Darsh-A/TasteFM-Mochy",
       "name": "TasteFM-Mochy",
       "modules": [
@@ -98,7 +68,7 @@
       "authorUrl": "https://github.com/Darsh-A",
       "kind": "source",
       "license": null,
-      "downloads": 67,
+      "downloads": 82,
       "stars": 0,
       "description": "A Home and Algorithm module pack for Mochy Music powered by Last.fm",
       "readme": "A scrobble-driven recommendation and Up Next radio pack (`.mochypck`) supporting **ListenBrainz** (no API key required), **Last.fm**, and **Libre.fm**, with built-in **Lo-fi & Sleep music gating**.",
@@ -126,6 +96,36 @@
       "available": true
     },
     {
+      "repo": "1ofx9/navichy",
+      "name": "navichy",
+      "modules": [
+        "Navichy"
+      ],
+      "url": "https://github.com/1ofx9/navichy",
+      "author": "1ofx9",
+      "authorUrl": "https://github.com/1ofx9",
+      "kind": "source",
+      "license": "MIT",
+      "downloads": 79,
+      "stars": 0,
+      "description": "Navidrome/Subsonic module for Mochy Music.",
+      "readme": "Direct Navidrome / Subsonic source pack (`.mochypck`) for Mochy Music. Connects straight to your server without a proxy or Docker container.",
+      "image": "https://opengraph.githubassets.com/catalog/1ofx9/navichy",
+      "avatar": "https://avatars.githubusercontent.com/u/76804630?v=4",
+      "updatedAt": "2026-12-07T16:32:55Z",
+      "assets": [
+        {
+          "name": "navichy.mochypck",
+          "url": "https://github.com/1ofx9/navichy/releases/download/v1.0.9/navichy.mochypck",
+          "format": "pack",
+          "moduleId": "navichy",
+          "module": "Navichy",
+          "version": "1.0.9"
+        }
+      ],
+      "available": true
+    },
+    {
       "repo": "Ichiro786/ultima",
       "name": "ultima",
       "modules": [
@@ -136,7 +136,7 @@
       "authorUrl": "https://github.com/Ichiro786",
       "kind": "source",
       "license": null,
-      "downloads": 64,
+      "downloads": 73,
       "stars": 0,
       "description": "Free FLAC web module for Mochy-Music: Monochrome, Instable, Muzo and Archive.org. No account, no subscription.",
       "readme": "Free FLAC for Mochy-Music, no account, no subscription. A web module that fans out to free sources in parallel and returns lossless streams Mochy can play.",
@@ -171,7 +171,7 @@
       "authorUrl": "https://github.com/Rikki53",
       "kind": "theme",
       "license": null,
-      "downloads": 57,
+      "downloads": 72,
       "stars": 0,
       "description": "ChordWave module catalog — community player themes collected from the Mochy community channel, republished with credit to the original authors.",
       "readme": "The in-app module catalog for ChordWave (a free music player built on Mochy Music).",
@@ -233,7 +233,7 @@
       "authorUrl": "https://github.com/valenelpequecorbalan",
       "kind": "theme",
       "license": "MIT",
-      "downloads": 53,
+      "downloads": 60,
       "stars": 0,
       "description": "Primer módulo de apariencia de Valentino para Mochy Music: Liquid Glass azul y oro. Sugerencias bienvenidas.",
       "readme": "**Versión 1.0.4 · primera versión pública (cuarto parche).**",
@@ -263,7 +263,7 @@
       "authorUrl": "https://github.com/therielvokk-eng",
       "kind": "theme",
       "license": null,
-      "downloads": 40,
+      "downloads": 42,
       "stars": 1,
       "description": "Module for Mochy Music App",
       "readme": "",
